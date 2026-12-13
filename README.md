@@ -129,6 +129,10 @@ The intended architecture prioritizes private network access, encrypted administ
 Infrastructure is not merely about deploying services. It is about understanding the underlying systems, their dependencies, operational limitations, and security implications.
 
 ---
+## Technical Documentation
+
+- [Hardware Specifications and Performance Baseline](docs/hardware.md)
+
 
 **Maintained by Aum Mange**
 
